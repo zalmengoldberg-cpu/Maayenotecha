@@ -1,0 +1,50 @@
+<!DOCTYPE html><html dir="rtl"><head><meta charset="utf-8"><style>
+@font-face{font-family:R;font-weight:500;src:url(rubik-hebrew-500-normal.woff2)}
+@font-face{font-family:R;font-weight:700;src:url(rubik-hebrew-700-normal.woff2)}
+@font-face{font-family:R;font-weight:800;src:url(rubik-hebrew-800-normal.woff2)}
+@font-face{font-family:R;font-weight:500;src:url(rubik-latin-500-normal.woff2);unicode-range:U+0030-0039,U+0021-002F}
+@font-face{font-family:R;font-weight:700;src:url(rubik-latin-700-normal.woff2);unicode-range:U+0030-0039,U+0021-002F}
+@font-face{font-family:R;font-weight:800;src:url(rubik-latin-800-normal.woff2);unicode-range:U+0030-0039,U+0021-002F}
+@font-face{font-family:S;src:url(suez-one-hebrew-400-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--gold:#e7c675;--gold2:#b98a34;--cream:#f4ead2}
+body{width:1080px;height:1080px;overflow:hidden;font-family:R;color:#fff;position:relative;
+ background:radial-gradient(ellipse 70% 45% at 50% 14%,rgba(255,190,90,.22),transparent 70%),radial-gradient(ellipse at 50% 40%,#16295a 0%,#0b1735 55%,#060c1f 100%)}
+.stars{position:absolute;inset:0;background-image:radial-gradient(1.4px 1.4px at 12% 22%,#fff8,transparent),radial-gradient(1px 1px at 85% 30%,#fff7,transparent),radial-gradient(1.2px 1.2px at 20% 70%,#fff6,transparent),radial-gradient(1px 1px at 78% 78%,#fff6,transparent),radial-gradient(1.3px 1.3px at 92% 55%,#fff7,transparent),radial-gradient(1px 1px at 6% 48%,#fff5,transparent),radial-gradient(1.2px 1.2px at 30% 9%,#fff6,transparent),radial-gradient(1px 1px at 70% 8%,#fff6,transparent)}
+.frame{position:absolute;inset:26px;border:2px solid rgba(231,198,117,.55);border-radius:6px}
+.frame:after{content:"";position:absolute;inset:9px;border:1px solid rgba(231,198,117,.25);border-radius:3px}
+.bh{position:absolute;top:48px;right:56px;font-size:20px;color:var(--cream);opacity:.85}
+.wrap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.menorah{margin-top:44px}
+.intro{margin-top:6px;font-size:33px;font-weight:500;color:var(--cream);line-height:1.35}
+.title{font-family:S;font-size:182px;line-height:1.02;margin-top:2px;
+ background:linear-gradient(180deg,#fff3c9 0%,#f0d07f 40%,#c99a3f 75%,#f2d58a 100%);-webkit-background-clip:text;color:transparent;
+ filter:drop-shadow(0 6px 18px rgba(0,0,0,.55))}
+.div{display:flex;align-items:center;gap:14px;margin:4px 0 6px}
+.div i{display:block;width:150px;height:2px;background:linear-gradient(90deg,transparent,var(--gold))}
+.div i:last-child{transform:scaleX(-1)}
+.div b{width:12px;height:12px;background:var(--gold);transform:rotate(45deg)}
+.sons{font-size:50px;font-weight:800;letter-spacing:.5px}
+.card{margin-top:26px;width:800px;padding:22px 30px 24px;border:1.5px solid rgba(231,198,117,.6);border-radius:18px;background:rgba(255,255,255,.05)}
+.when{font-size:37px;font-weight:700;color:var(--gold)}
+.where{margin-top:12px;font-size:33px;font-weight:500;line-height:1.35}
+.where b{font-weight:800;font-size:36px}
+.greet{margin-top:28px;font-family:S;font-size:38px;color:var(--gold)}
+.names{margin-top:12px;font-size:31px;font-weight:700;line-height:1.3}
+.names span{display:block;font-weight:500;font-size:27px;color:var(--cream)}
+</style></head><body>
+<div class="stars"></div><div class="frame"></div><div class="bh">ב"ה</div>
+<div class="wrap">
+ <img class="menorah" src="menorah.svg" width="300" height="197">
+ <div class="intro">בשבח והודיה לה' יתברך<br>אנו שמחים להודיע על</div>
+ <div class="title">השלום זכר</div>
+ <div class="div"><i></i><b></b><i></i></div>
+ <div class="sons">לבנינו שנולדו למז"ט</div>
+ <div class="card">
+  <div class="when">בליל ש"ק פרשת מקץ - זאת חנוכה</div>
+  <div class="where">בבית חמינו הרב מנחם עמוס מושקוביץ<br><b>רחוב ספר הזכרונות 7</b></div>
+ </div>
+ <div class="greet">א גוטן שבת און א פריילעכן חנוכה</div>
+ <div class="names">אברמי זלמנוב &nbsp;•&nbsp; זלמן גאלדבערג<span>והמשפחות</span></div>
+</div>
+</body></html>
